@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Thejus Rajeev 👋
 
-<!--
-**thejusrajeev72-blip/thejusrajeev72-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BCA Graduate (2026)**  
+Passionate about **AWS Serverless Architecture**, **System Performance Optimization**, and **Backend Engineering**.
 
-Here are some ideas to get you started:
+📍 Kerala, India (Open to Kochi, Thiruvananthapuram & Bengaluru)  
+🔗 [LinkedIn](https://www.linkedin.com/in/thejus-rajeev-5017363a9) • 🏅 [Credly Badges](https://www.credly.com/users/thejus-rajeev) • 📧 thejusrajeev72@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+- **[Smart Leave & Absence Management Engine](https://github.com/thejusrajeev72-blip/smart-leave-management-engine)** — Full-cycle serverless leave workflow on AWS (DynamoDB, Lambda, Step Functions, API Gateway, SNS, SES, EventBridge, Cognito, S3) with 48h timeout escalation and atomic balance transactions.
+- **Smart Version Control System (Mini-Git)** — Java-based CLI version control system implementing core repository tracking and commit workflows.
+
+### 🛠️ Tech Stack
+`AWS (Lambda, DynamoDB, Step Functions, API Gateway, S3, Cognito, SES, SNS, EventBridge, IAM)` • `Python` • `Java` • `HTML/CSS/JavaScript` • `Git`
